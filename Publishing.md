@@ -1,0 +1,1 @@
+Use the standard `yarn publish` command to release a new version of your library. This will ask you the new version to release, commit the new `package.json` version and create a tag. It's very important that you push the new commit and tag to prevent publishing conflicts.
