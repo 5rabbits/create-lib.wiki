@@ -3,3 +3,5 @@ We use [Storybook](https://storybook.js.org/) to locally develop our new librari
 Visit _https://ACCOUNT.github.io/REPOSITORY_NAME_ to access your project stories.
 
 For example, if my library repository is https://github.com/5rabbits/time-input, the stories url will be https://5rabbits.github.io/time-input.
+
+You could also run `yarn deploy-storybook` to deploy the stories manually.
